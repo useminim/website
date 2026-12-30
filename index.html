@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>minim · Créez une fois, automatisez à l'infini</title>
+    <meta
+      name="description"
+      content="minim renomme, range et convertit vos documents tout seul, directement sur votre ordinateur. Vos fichiers ne quittent jamais votre machine."
+    />
+    <meta name="theme-color" content="#5E53DE" />
+    <meta property="og:title" content="minim · Créez une fois, automatisez à l'infini" />
+    <meta
+      property="og:description"
+      content="L'application qui range vos documents à votre place, sans qu'ils quittent votre ordinateur."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content="https://useminim.com/images/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="minim : créez une fois, automatisez à l'infini."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/vitrine.css" />
+    <script src="/motion.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="nav" data-nav>
+      <div class="nav__inner">
+        <a class="brand" href="#haut" aria-label="minim, retour en haut de la page">
+          <img src="/images/logo.svg" alt="" width="28" height="28" />
+          <span>minim</span>
+        </a>
+        <nav class="nav__menu" id="menu" aria-label="Navigation principale">
+          <ul class="nav__links">
+            <li><a href="#fonctionnement">Fonctionnement</a></li>
+            <li><a href="#workflows">Workflows</a></li>
+            <li><a href="#confidentialite">Confidentialité</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#equipe">Équipe</a></li>
+          </ul>
+        </nav>
+        <a class="button button--small" href="https://www.instagram.com/minimteam/" rel="noopener">
+          Suivre le projet
+        </a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Ouvrir le menu"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <!-- Ouverture : la promesse, puis la pile de documents qui sert de scène au défilement. -->
+      <section class="hero" id="haut" aria-labelledby="hero-titre">
+        <img class="hero__mark" src="/images/logo.svg" alt="" width="88" height="88" />
+        <h1 class="hero__title" id="hero-titre">
+          <span>Créez une fois.</span>
+          <span>Automatisez à&nbsp;l'infini.</span>
+        </h1>
+        <p class="hero__lead">
+          minim reconnaît vos documents, les renomme, les range et les convertit à votre place.
+          Directement sur votre ordinateur, sans rien envoyer nulle part.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#fonctionnement">Voir comment ça marche</a>
+          <a class="button button--ghost" href="https://www.instagram.com/minimteam/" rel="noopener">
+            Suivre l'avancement
+          </a>
+        </div>
+        <p class="hero__platforms">Pour Windows, macOS et Linux</p>
+      </section>
+
+      <!-- Scène épinglée : le désordre devient rangé au fil du défilement. -->
+      <section class="scene" id="fonctionnement" aria-labelledby="scene-titre" data-scene data-spy="fonctionnement">
+        <div class="scene__sticky">
+          <div class="scene__copy">
+            <h2 class="scene__title" id="scene-titre">Du désordre au rangement, sans y penser.</h2>
+            <ol class="scene__steps">
+              <li data-step="1">
+                <strong>Les documents arrivent.</strong>
+                <span>Scans, factures, pièces jointes : des noms que personne ne relit.</span>
+              </li>
+              <li data-step="2">
+                <strong>minim les reconnaît.</strong>
+                <span>Le nom, la date, le type de fichier ou le contenu suffisent à les identifier.</span>
+              </li>
+              <li data-step="3">
+                <strong>minim les renomme.</strong>
+                <span>Avec un modèle que vous choisissez une fois pour toutes.</span>
+              </li>
+              <li data-step="4">
+                <strong>Et les range.</strong>
+                <span>Chaque fichier rejoint son dossier. Vous n'avez rien eu à faire.</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="stage" aria-hidden="true" data-stage>
+            <div class="stage__rule" data-rule>
+              <p class="rule__line"><span class="rule__key">Quand</span> c'est une facture, un devis, une fiche de paie…</p>
+              <p class="rule__line"><span class="rule__key">Alors</span> renommer, puis ranger au bon endroit</p>
+            </div>
+
+            <div class="folder" data-folder="0">
+              <span>Comptabilité</span>
+              <small class="folder__count" data-count>0 document</small>
+            </div>
+            <div class="folder" data-folder="1">
+              <span>Clients</span>
+              <small class="folder__count" data-count>0 document</small>
+            </div>
+            <div class="folder" data-folder="2">
+              <span>Personnel</span>
+              <small class="folder__count" data-count>0 document</small>
+            </div>
+
+            <div class="file" data-file="0" data-to="0">
+              <span class="file__name file__name--before">facture (3).pdf</span>
+              <span class="file__name file__name--after">2028-03_EDF_facture.pdf</span>
+            </div>
+            <div class="file" data-file="1" data-to="1">
+              <span class="file__name file__name--before">scan_0042.pdf</span>
+              <span class="file__name file__name--after">Devis_Martin_2028-04.pdf</span>
+            </div>
+            <div class="file" data-file="2" data-to="2">
+              <span class="file__name file__name--before">IMG_2231.jpg</span>
+              <span class="file__name file__name--after">Arrêt_maladie_2028-04-12.pdf</span>
+            </div>
+            <div class="file" data-file="3" data-to="0">
+              <span class="file__name file__name--before">Document1 copie.pdf</span>
+              <span class="file__name file__name--after">2028-04_Orange_facture.pdf</span>
+            </div>
+            <div class="file" data-file="4" data-to="1">
+              <span class="file__name file__name--before">PJ_mail_final_v2.docx</span>
+              <span class="file__name file__name--after">Contrat_Durand_2028.docx</span>
+            </div>
+            <div class="file" data-file="5" data-to="2">
+              <span class="file__name file__name--before">numérisation.pdf</span>
+              <span class="file__name file__name--after">Fiche_paie_2028-03.pdf</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Les workflows, dits comme dans l'application : une phrase « Quand… Alors… ». -->
+      <section class="workflows" id="workflows" aria-labelledby="workflows-titre" data-spy="workflows">
+        <div class="container">
+          <h2 class="section-title" id="workflows-titre">Un workflow, c'est une phrase.</h2>
+          <p class="section-lead">
+            Vous décrivez les documents à reconnaître, puis ce qu'il faut en faire. minim s'occupe
+            du reste, à chaque nouveau fichier.
+          </p>
+
+          <ul class="sentences">
+            <li class="sentence">
+              <p class="sentence__who">Une auto-école</p>
+              <p class="sentence__text">
+                <span class="sentence__key">Quand</span> le nom contient
+                <span class="chip">« permis »</span> et le fichier est un
+                <span class="chip">PDF</span>, <span class="sentence__key">alors</span> renommer en
+                <span class="chip chip--action">{date du jour}_{nom d'origine}</span>, puis déplacer vers
+                <span class="chip chip--action">Élèves / Dossiers</span>.
+              </p>
+            </li>
+            <li class="sentence">
+              <p class="sentence__who">Un cabinet comptable</p>
+              <p class="sentence__text">
+                <span class="sentence__key">Quand</span> le document contient le champ
+                <span class="chip">montant</span> et un <span class="chip">tableau</span>,
+                <span class="sentence__key">alors</span> extraire les champs en
+                <span class="chip chip--action">CSV</span>, puis copier vers
+                <span class="chip chip--action">Clients / 2028</span>.
+              </p>
+            </li>
+            <li class="sentence">
+              <p class="sentence__who">Un secrétariat</p>
+              <p class="sentence__text">
+                <span class="sentence__key">Quand</span> le fichier est une
+                <span class="chip">image</span>, <span class="sentence__key">alors</span> convertir en
+                <span class="chip chip--action">PDF</span>, puis déplacer vers
+                <span class="chip chip--action">Courrier entrant</span>.
+              </p>
+            </li>
+          </ul>
+
+          <div class="capabilities">
+            <div class="capabilities__col">
+              <h3>Reconnaître un document par</h3>
+              <ul>
+                <li>son nom, ou une date dans son nom</li>
+                <li>son type : PDF, image, Word, Excel</li>
+                <li>le texte qu'il contient</li>
+                <li>un champ détecté : date, montant…</li>
+                <li>la présence d'un tableau</li>
+              </ul>
+            </div>
+            <div class="capabilities__col">
+              <h3>Puis, dans l'ordre que vous voulez</h3>
+              <ul>
+                <li>le renommer avec vos variables</li>
+                <li>le déplacer ou le copier</li>
+                <li>le convertir en PDF, PNG ou JPEG</li>
+                <li>extraire ses champs en CSV ou JSON</li>
+                <li>l'envoyer par e-mail <span class="soon">bientôt</span></li>
+              </ul>
+            </div>
+            <div class="capabilities__col">
+              <h3>Avant de l'activer</h3>
+              <ul>
+                <li>essayez-le sur un vrai fichier</li>
+                <li>voyez condition par condition pourquoi il le reconnaît</li>
+                <li>simulez les actions : rien n'est écrit tant que vous ne validez pas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- La zone d'attente : ce que fait minim quand il n'est pas sûr. -->
+      <section class="doubt" aria-labelledby="doute-titre" data-spy="workflows">
+        <div class="container doubt__inner">
+          <div>
+            <h2 class="section-title" id="doute-titre">Dans le doute, minim vous demande.</h2>
+            <p class="section-lead">
+              Quand aucun workflow ne reconnaît un document avec certitude, ou qu'une action
+              échoue, le fichier attend dans la zone d'attente. Vous choisissez le bon workflow,
+              vous réessayez ou vous l'ignorez. Rien n'est jamais rangé au hasard.
+            </p>
+          </div>
+          <div class="waiting" aria-hidden="true">
+            <p class="waiting__head">Zone d'attente</p>
+            <div class="waiting__item">
+              <span class="waiting__file">releve_banque.pdf</span>
+              <span class="waiting__why">2 workflows possibles</span>
+            </div>
+            <div class="waiting__item">
+              <span class="waiting__file">photo_ticket.jpg</span>
+              <span class="waiting__why">Aucun workflow ne correspond</span>
+            </div>
+            <div class="waiting__choices">
+              <span class="pill pill--active">Choisir un workflow</span>
+              <span class="pill">Réessayer</span>
+              <span class="pill">Ignorer</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Confidentialité : le principe non négociable du produit. -->
+      <section class="privacy" id="confidentialite" aria-labelledby="privacy-titre" data-spy="confidentialite">
+        <div class="container">
+          <h2 class="privacy__title" id="privacy-titre">
+            Vos documents ne quittent jamais votre ordinateur.
+          </h2>
+          <dl class="privacy__facts">
+            <div>
+              <dt>Fonctionne hors ligne</dt>
+              <dd>Toute l'analyse et toutes les actions se font sur votre machine, sans connexion.</dd>
+            </div>
+            <div>
+              <dt>Données chiffrées</dt>
+              <dd>
+                La base locale est entièrement chiffrée, avec une clé gardée dans le trousseau de
+                votre système.
+              </dd>
+            </div>
+            <div>
+              <dt>Compte facultatif</dt>
+              <dd>
+                Un compte sert seulement à retrouver vos workflows sur vos autres ordinateurs. Il
+                est hébergé en Europe et ne voit jamais vos fichiers.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Pour qui : les publics visés par le projet. -->
+      <section class="audience" aria-labelledby="audience-titre">
+        <div class="container">
+          <h2 class="section-title" id="audience-titre">Pour ceux qui ont mieux à faire que trier.</h2>
+          <ul class="audience__list">
+            <li>
+              <h3>Freelances</h3>
+              <p>Factures, devis et justificatifs rangés pour la compta, sans y passer le dimanche.</p>
+            </li>
+            <li>
+              <h3>Secrétariats</h3>
+              <p>Le courrier scanné renommé et classé dès qu'il arrive, pour toute l'équipe.</p>
+            </li>
+            <li>
+              <h3>Auto-écoles</h3>
+              <p>Les dossiers d'élèves complets et au bon endroit, sans chercher la bonne pièce.</p>
+            </li>
+            <li>
+              <h3>PME</h3>
+              <p>Des règles de classement communes, appliquées pareil sur chaque poste.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Questions fréquentes. -->
+      <section class="faq" id="faq" aria-labelledby="faq-titre" data-spy="faq">
+        <div class="container faq__inner">
+          <h2 class="section-title" id="faq-titre">Questions fréquentes</h2>
+          <div class="faq__list">
+            <details>
+              <summary>Quand pourra-t-on utiliser minim ?</summary>
+              <p>
+                minim est en cours de développement. La date de sortie sera annoncée sur notre
+                Instagram : abonnez-vous pour être prévenu.
+              </p>
+            </details>
+            <details>
+              <summary>Combien coûtera minim ?</summary>
+              <p>Les tarifs ne sont pas encore fixés. Ils seront annoncés avant la sortie.</p>
+            </details>
+            <details>
+              <summary>Sur quels ordinateurs fonctionne minim ?</summary>
+              <p>Sur Windows, macOS et Linux.</p>
+            </details>
+            <details>
+              <summary>Quels fichiers minim sait-il traiter ?</summary>
+              <p>Les documents PDF, les images PNG, JPEG et TIFF, les documents Word et les classeurs Excel.</p>
+            </details>
+            <details>
+              <summary>Faut-il une connexion internet ?</summary>
+              <p>
+                Non. minim fonctionne entièrement hors ligne : la reconnaissance des documents et
+                toutes les actions se font sur votre ordinateur.
+              </p>
+            </details>
+            <details>
+              <summary>Faut-il créer un compte ?</summary>
+              <p>
+                Non. Un compte sert seulement à retrouver vos workflows sur vos autres ordinateurs.
+                Sans compte, minim fonctionne normalement.
+              </p>
+            </details>
+            <details>
+              <summary>Mes documents sont-ils envoyés quelque part ?</summary>
+              <p>
+                Jamais, sauf si vous configurez vous-même une action qui les envoie. Même avec un
+                compte, seuls vos réglages de workflows sont synchronisés, jamais vos fichiers.
+              </p>
+            </details>
+            <details>
+              <summary>Que se passe-t-il si minim se trompe de document ?</summary>
+              <p>
+                Quand minim n'est pas sûr, il ne fait rien : le document attend dans la zone
+                d'attente jusqu'à ce que vous choisissiez quoi en faire. Vous pouvez aussi essayer un
+                workflow sur un fichier avant de l'activer.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Appel final et équipe. -->
+      <section class="closing" id="equipe" aria-labelledby="closing-titre" data-spy="equipe">
+        <div class="container closing__inner">
+          <img src="/images/logo.svg" alt="" width="64" height="64" />
+          <h2 class="closing__title" id="closing-titre">minim arrive bientôt.</h2>
+          <p class="section-lead">
+            L'application est en cours de développement. Suivez l'avancement et soyez les premiers à
+            l'essayer.
+          </p>
+          <a class="button" href="https://www.instagram.com/minimteam/" rel="noopener">
+            Suivre minim sur Instagram
+          </a>
+          <p class="closing__team">
+            Conçu par Rada.A, Mikaëla.R, Arthur.D, Alexandre.B et Aurélien.L, dans le cadre de l'Epitech Innovative
+            Project 2028.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="brand" href="#haut">
+          <img src="/images/logo.svg" alt="" width="22" height="22" />
+          <span>minim</span>
+        </a>
+        <p>© 2028 L'équipe minim</p>
+        <ul class="footer__links">
+          <li><a href="/confidentialite/">Confidentialité</a></li>
+          <li><a href="/mentions-legales/">Mentions légales</a></li>
+          <li><a href="https://www.instagram.com/minimteam/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script type="module" src="/src/vitrine.js"></script>
+  </body>
+</html>

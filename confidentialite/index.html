@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Les liens des e-mails portent un jeton : il ne doit fuir vers aucun site. -->
+    <meta name="referrer" content="no-referrer" />
+    <title>Confidentialité · minim</title>
+    <meta name="description" content="Ce que minim fait de vos documents et des données de votre compte." />
+    <meta name="theme-color" content="#5E53DE" />
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/vitrine.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="nav" data-nav>
+      <div class="nav__inner">
+        <a class="brand" href="/" aria-label="minim, retour à l'accueil">
+          <img src="/images/logo.svg" alt="" width="28" height="28" />
+          <span>minim</span>
+        </a>
+        <a class="button button--small button--ghost nav__back" href="/">Retour au site</a>
+      </div>
+    </header>
+
+    <main id="contenu" class="legal">
+      <div class="container">
+        <h1>Confidentialité</h1>
+        <p>Version de travail du 30 décembre 2026, à faire valider avant la sortie de minim.</p>
+
+        <h2>Vos documents</h2>
+        <p>
+          minim traite vos documents sur votre ordinateur. Il ne les envoie nulle part, sauf si vous
+          configurez vous-même une action qui les envoie.
+        </p>
+
+        <h2>Le compte minim</h2>
+        <p>Le compte est facultatif. Si vous en créez un, nous conservons :</p>
+        <ul>
+          <li>votre adresse e-mail et une empreinte de votre mot de passe, jamais le mot de passe lui-même ;</li>
+          <li>si vous exercez une profession de santé : la synchronisation est alors désactivée, faute d'hébergement certifié pour les données de santé ;</li>
+          <li>plus tard, vos réglages de workflows, chiffrés sur votre ordinateur avant l'envoi.</li>
+        </ul>
+        <p>Ces données servent à faire fonctionner votre compte. Elles ne sont ni vendues, ni utilisées à des fins publicitaires.</p>
+
+        <h2>Sous-traitants</h2>
+        <ul>
+          <li>Supabase : comptes et sauvegarde, serveurs dans l'Union européenne (Paris).</li>
+          <li>Brevo : envoi des e-mails de confirmation et de réinitialisation (France).</li>
+          <li>GitHub Pages : hébergement de ce site.</li>
+        </ul>
+
+        <h2>Ce site</h2>
+        <p>
+          Ce site n'utilise ni cookie, ni outil de mesure d'audience. Les pages de compte échangent
+          directement avec Supabase le lien reçu par e-mail ; rien n'est conservé dans votre navigateur.
+        </p>
+
+        <h2>Vos droits</h2>
+        <p>
+          Vous pouvez supprimer votre compte depuis l'application minim, ce qui efface vos données.
+          Pour toute question ou pour exercer vos droits (accès, rectification, effacement,
+          opposition), écrivez à <span class="todo">à compléter : adresse de contact</span>. Vous pouvez aussi saisir la CNIL
+          (<a href="https://www.cnil.fr/" rel="noopener">cnil.fr</a>).
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="brand" href="/">
+          <img src="/images/logo.svg" alt="" width="22" height="22" />
+          <span>minim</span>
+        </a>
+        <p>© 2028 L'équipe minim</p>
+        <ul class="footer__links">
+          <li><a href="/confidentialite/">Confidentialité</a></li>
+          <li><a href="/mentions-legales/">Mentions légales</a></li>
+          <li><a href="https://www.instagram.com/minimteam/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

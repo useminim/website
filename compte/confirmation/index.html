@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Les liens des e-mails portent un jeton : il ne doit fuir vers aucun site. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <title>Confirmer votre adresse · minim</title>
+    <meta name="description" content="Confirmez l'adresse e-mail de votre compte minim." />
+    <meta name="theme-color" content="#5E53DE" />
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/vitrine.css" />
+    <link rel="stylesheet" href="/src/pages.css" />
+    <script type="module" src="/src/confirmation.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="nav" data-nav>
+      <div class="nav__inner">
+        <a class="brand" href="/" aria-label="minim, retour à l'accueil">
+          <img src="/images/logo.svg" alt="" width="28" height="28" />
+          <span>minim</span>
+        </a>
+        <a class="button button--small button--ghost nav__back" href="/">Retour au site</a>
+      </div>
+    </header>
+
+    <main id="contenu" class="legal">
+      <div class="container">
+        <section data-state="pret" hidden>
+          <h1 tabindex="-1">Confirmer votre adresse e-mail</h1>
+          <p>Cliquez sur le bouton pour activer votre compte minim.</p>
+          <p class="actions">
+            <button class="button" type="button" id="confirmer">Confirmer mon adresse</button>
+          </p>
+        </section>
+        <section data-state="confirme" hidden>
+          <h1 tabindex="-1">Adresse confirmée</h1>
+          <p class="notice" role="status">Votre compte minim est activé.</p>
+          <p>Retournez dans l'application minim et connectez-vous avec votre e-mail et votre mot de passe.</p>
+        </section>
+        <section data-state="erreur" hidden>
+          <h1 tabindex="-1">Confirmation impossible</h1>
+          <p class="notice notice--error" id="erreur" role="alert"></p>
+        </section>
+        <noscript>
+          <p class="notice notice--error">Cette page a besoin de JavaScript pour confirmer votre adresse.</p>
+        </noscript>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="brand" href="/">
+          <img src="/images/logo.svg" alt="" width="22" height="22" />
+          <span>minim</span>
+        </a>
+        <p>© 2028 L'équipe minim</p>
+        <ul class="footer__links">
+          <li><a href="/confidentialite/">Confidentialité</a></li>
+          <li><a href="/mentions-legales/">Mentions légales</a></li>
+          <li><a href="https://www.instagram.com/minimteam/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

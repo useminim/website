@@ -1,0 +1,71 @@
+# Publication sur GitHub Pages à chaque merge sur main. L'adresse du projet
+# Supabase et sa clé publique viennent des variables du dépôt (Settings →
+# Secrets and variables → Actions → Variables) : ce ne sont pas des secrets,
+# elles sont lisibles dans les pages publiées. La clé « service » n'y va
+# jamais.
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      # Sans ces variables, les pages de compte ne pourraient rien confirmer :
+      # mieux vaut ne rien publier.
+      - name: Check the Supabase variables
+        env:
+          URL: ${{ vars.MINIM_SITE_SUPABASE_URL }}
+          KEY: ${{ vars.MINIM_SITE_SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$URL" ] || [ -z "$KEY" ]; then
+            echo "::error::Variables MINIM_SITE_SUPABASE_URL et MINIM_SITE_SUPABASE_ANON_KEY manquantes."
+            exit 1
+          fi
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build the site
+        run: pnpm build
+        env:
+          MINIM_SITE_SUPABASE_URL: ${{ vars.MINIM_SITE_SUPABASE_URL }}
+          MINIM_SITE_SUPABASE_ANON_KEY: ${{ vars.MINIM_SITE_SUPABASE_ANON_KEY }}
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

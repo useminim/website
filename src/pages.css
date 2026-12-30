@@ -1,0 +1,82 @@
+/*
+ * Pages secondaires (compte, confidentialité, mentions légales) : elles
+ * reprennent la charte de la vitrine (vitrine.css) et n'ajoutent que les
+ * formulaires et les messages.
+ */
+
+.legal .actions {
+  margin-top: 1.75rem;
+}
+
+.legal .button {
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.legal .button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+/* Titres qui reçoivent le focus quand l'état de la page change : le lecteur
+   d'écran les annonce, sans contour visible. */
+.legal [tabindex="-1"]:focus {
+  outline: none;
+}
+
+.notice {
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: var(--lavender);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.notice--error {
+  background: #fdecec;
+  color: #8c1d18;
+}
+
+.form {
+  margin-top: 2rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.375rem;
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  font-weight: 650;
+}
+
+.field input {
+  min-height: 3rem;
+  padding: 0.625rem 1rem;
+  border: 2px solid var(--lilac);
+  border-radius: 0.75rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.field input:focus-visible {
+  border-color: var(--indigo);
+  outline-offset: 1px;
+}
+
+.field input[aria-invalid="true"] {
+  border-color: #b3261e;
+}
+
+.field__hint {
+  font-size: var(--step--1);
+  color: var(--ink-soft);
+}
+
+.legal .form__problem {
+  color: #8c1d18;
+  font-weight: 650;
+}
