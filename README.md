@@ -1,6 +1,6 @@
 # Site de minim
 
-Site de [minim](https://github.com/useminim/project), publié sur GitHub Pages à l'adresse https://useminim.com.
+Site de [minim](https://github.com/useminim/project), publié sur GitHub Pages à l'adresse https://useminim.fr.
 
 - `/` : la vitrine ;
 - `/compte/confirmation/` : confirmation de l'adresse e-mail (inscription, changement d'adresse) ;
@@ -46,7 +46,7 @@ Mise en place (une fois) :
    - `@` : enregistrements `A` vers `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` et `AAAA` vers `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` ;
    - `www` : `CNAME` vers `useminim.github.io`.
 2. **Vérifier le domaine** dans l'organisation GitHub (Settings → Pages → Add a domain, enregistrement `TXT` indiqué par GitHub) : personne d'autre ne peut alors publier une page GitHub sous ce domaine.
-3. **Pages** (Settings du dépôt → Pages) : source « GitHub Actions », domaine personnalisé `useminim.com`, puis « Enforce HTTPS » une fois le certificat émis.
+3. **Pages** (Settings du dépôt → Pages) : source « GitHub Actions », domaine personnalisé `useminim.fr`, puis « Enforce HTTPS » une fois le certificat émis.
 4. **Variables** (Settings → Secrets and variables → Actions → Variables) : `MINIM_SITE_SUPABASE_URL` et `MINIM_SITE_SUPABASE_ANON_KEY`, puis relancer le workflow « Deploy ».
 
 La configuration de Supabase (URL du site, modèles d'e-mails, envoi par Brevo) est décrite dans `supabase/README.md` du dépôt de l'application.
